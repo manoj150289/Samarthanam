@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 620" fill="none">
+<defs>
+<linearGradient id="base" x1="90" y1="76" x2="712" y2="618" gradientUnits="userSpaceOnUse"><stop stop-color="#22213c"/><stop offset="1" stop-color="#111127"/></linearGradient>
+<linearGradient id="face" x1="140" y1="150" x2="530" y2="500" gradientUnits="userSpaceOnUse"><stop stop-color="#d1d4ff"/><stop offset=".45" stop-color="#7165f2"/><stop offset="1" stop-color="#3329ba"/></linearGradient>
+<linearGradient id="edge" x1="250" y1="200" x2="560" y2="510" gradientUnits="userSpaceOnUse"><stop stop-color="#7a75fa"/><stop offset="1" stop-color="#242961"/></linearGradient>
+<linearGradient id="green" x1="350" y1="200" x2="525" y2="330" gradientUnits="userSpaceOnUse"><stop stop-color="#c5fdef"/><stop offset="1" stop-color="#45bba9"/></linearGradient>
+<radialGradient id="glow"><stop stop-color="#6355ff" stop-opacity=".52"/><stop offset="1" stop-color="#6355ff" stop-opacity="0"/></radialGradient>
+<pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" stroke="#d4d2ff" stroke-opacity=".06"/></pattern>
+<filter id="shadow"><feGaussianBlur stdDeviation="24"/></filter>
+</defs>
+<rect width="760" height="620" rx="8" fill="url(#base)"/><rect width="760" height="620" rx="8" fill="url(#grid)"/><ellipse cx="420" cy="300" rx="350" ry="285" fill="url(#glow)"/>
+<g stroke="#a8a0ff" stroke-opacity=".32"><path d="M83 396 380 226l295 170M83 396v22l297 172 295-172v-22M380 226v24M380 590v-38"/><path d="M126 438 380 291l254 147M126 474 380 327l254 147M172 504 380 383l208 121"/><path d="M207 326 505 497M255 299 552 470M302 273 600 443"/></g>
+<ellipse cx="391" cy="474" rx="202" ry="61" fill="#060619" opacity=".8" filter="url(#shadow)"/>
+<!-- three rising translucent layers -->
+<g stroke="#b7aeff" stroke-width="1.4" stroke-linejoin="round">
+<path d="m146 330 234-135 234 135-234 135Z" fill="url(#face)"/><path d="m146 330 234 135v36L146 366Z" fill="#3f35ba"/><path d="m380 465 234-135v36L380 501Z" fill="#25236b"/>
+<path d="m183 268 197-114 197 114-197 114Z" fill="#9f95ff" fill-opacity=".55"/><path d="m183 268 197 114v29L183 297Z" fill="url(#edge)"/><path d="m380 382 197-114v29L380 411Z" fill="#343081"/>
+<path d="m231 206 149-86 149 86-149 86Z" fill="#b3a9ff" fill-opacity=".8"/><path d="m231 206 149 86v31L231 237Z" fill="#6356de"/><path d="m380 292 149-86v31L380 323Z" fill="#383090"/>
+</g>
+<g stroke="#e2e1ff" stroke-opacity=".64"><path d="M202 330 380 433 558 330 380 227Z"/><path d="m241 268 139-80 139 80-139 80Z"/><path d="m278 206 102-59 102 59-102 59Z"/></g>
+<g stroke="#d6ffee" stroke-width="1.5"><path d="m330 181 50-29 50 29-50 29Z" fill="url(#green)"/><path d="m330 181 50 29v49l-50-29Z" fill="#57c6b5"/><path d="m380 210 50-29v49l-50 29Z" fill="#198e91"/></g>
+<g fill="#d7d7ff"><circle cx="146" cy="330" r="4"/><circle cx="614" cy="330" r="4"/><circle cx="380" cy="465" r="4"/><circle cx="380" cy="120" r="4"/></g>
+<g stroke="#bdb6ff" stroke-opacity=".6" stroke-dasharray="4 7"><path d="M146 330H76V210h100"/><path d="M614 330h64V178H568"/><path d="M380 501v50"/><path d="M380 120V64"/></g>
+<g font-family="Arial,sans-serif" font-size="12" fill="#c8c5eb" letter-spacing="2"><text x="41" y="194">DATA</text><text x="560" y="161">INTELLIGENCE</text><text x="40" y="570">SYSTEMS / CONNECTED</text><text x="575" y="570">ENGINEERING</text></g>
+<g fill="#a6e9df"><circle cx="76" cy="210" r="3"/><circle cx="678" cy="178" r="3"/><circle cx="380" cy="64" r="3"/></g>
+</svg>
